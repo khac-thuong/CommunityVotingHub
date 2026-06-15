@@ -6,22 +6,22 @@ Community Voting Hub
 
 ## Project Description
 
-Community Voting Hub is a decentralized voting platform built on the Soroban smart contract framework of the Stellar blockchain. The platform enables communities, organizations, student groups, and decentralized teams to create proposals and conduct transparent voting processes directly on-chain.
+Community Voting Hub is a decentralized voting platform built on the Soroban smart contract framework of the Stellar blockchain. The platform enables communities, organizations, student groups, and decentralized teams to create a proposal and conduct transparent voting directly on-chain.
 
-By storing voting data on the blockchain, the system ensures transparency, integrity, and public verifiability of voting results while eliminating the need for centralized vote management.
+By storing voting data on the blockchain, the system provides transparency, public verifiability, and an auditable record of voting activity without relying on centralized vote management.
 
 ## Project Vision
 
 The vision of Community Voting Hub is to provide a simple, transparent, and trustless voting mechanism that empowers communities to make collective decisions securely.
 
-Traditional voting systems often rely on centralized platforms that can be manipulated or lack transparency. Community Voting Hub leverages blockchain technology to ensure that every vote is recorded immutably and that results can be independently verified by all participants.
+Traditional voting systems often rely on centralized platforms that may lack transparency. Community Voting Hub leverages blockchain technology to make voting results publicly accessible and independently verifiable by all participants.
 
 ## Key Features
 
-* **Proposal Creation:** Create community proposals for voting.
-* **Yes/No Voting:** Community members can vote in favor of or against a proposal.
+* **Proposal Creation:** Create a proposal for community voting.
+* **Yes/No Voting:** Users can vote in favor of or against the active proposal.
 * **Transparent Results:** Voting results are stored on-chain and can be viewed by anyone.
-* **Immutable Records:** Proposal information and vote counts cannot be altered once recorded.
+* **On-Chain Storage:** Proposal information and vote counts are maintained directly within the smart contract storage.
 * **Real-Time Vote Tracking:** Vote totals update automatically after each vote.
 * **Simple Governance Model:** Provides a foundation for decentralized governance applications.
 
@@ -31,7 +31,7 @@ Traditional voting systems often rely on centralized platforms that can be manip
 2. **Vote Yes:** Cast a positive vote for the active proposal.
 3. **Vote No:** Cast a negative vote for the active proposal.
 4. **View Results:** Retrieve the proposal and current voting statistics.
-5. **Analyze Outcome:** Compare YES and NO vote counts to determine community consensus.
+5. **Analyze Outcome:** Compare YES and NO vote counts to determine community sentiment.
 
 ## Example Workflow
 
@@ -59,6 +59,15 @@ YES
   "no_votes": 1
 }
 ```
+
+## Current Limitations
+
+* Supports only one active proposal at a time.
+* Does not restrict duplicate voting.
+* Does not include wallet authentication.
+* Does not support voting deadlines.
+* Does not support multiple simultaneous proposals.
+
 ## Future Scope
 
 * **Wallet-Based Authentication:** Restrict voting to verified wallet holders.
@@ -75,7 +84,7 @@ YES
 * Rust programming language.
 * Soroban SDK (v25).
 * Stellar Soroban smart contracts.
-* On-chain storage for immutable proposal and voting data.
+* On-chain storage for voting data.
 
 ## Smart Contract Functions
 
@@ -104,6 +113,7 @@ Contributions are welcome from blockchain developers, governance researchers, an
 This project is licensed under the MIT License.
 
 ### Contract Detail
+
 ID: CA52QCACVJ7D6DQZLEB5FED3ME3MZKCHLTE7IPPKQNWQUD4FYEEK3CUM
 
 (https://i.ibb.co/BV9sgkFD/screenshot-1781537071.png)
