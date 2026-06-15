@@ -105,4 +105,5 @@ This project is licensed under the MIT License.
 
 ### Contract Detail
 ID: CA52QCACVJ7D6DQZLEB5FED3ME3MZKCHLTE7IPPKQNWQUD4FYEEK3CUM
-![screenshot] (https://i.ibb.co/BV9sgkFD/screenshot-1781537071.png)
+
+(https://i.ibb.co/BV9sgkFD/screenshot-1781537071.png)
